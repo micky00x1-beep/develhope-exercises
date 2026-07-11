@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navigare il DOM</title>
+</head>
+
+<body>
+
+  <ul>
+    <li>1</li>
+    <li>2</li>
+    <li>3</li>
+  </ul>
+
+  <script>
+
+    const ul = document.querySelector("ul");
+
+    console.log(ul.parentElement);
+
+    console.log(ul.children[1].innerText);
+
+    const secondoLi = ul.children[1];
+
+    console.log(secondoLi.nextElementSibling.innerText);
+
+    console.log(secondoLi.previousElementSibling.innerText);
+
+  </script>
+
+</body>
+</html>
